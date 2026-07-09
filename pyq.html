@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Previous Year Questions - GATE Master</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .pyq-list {
+            margin-top: 30px;
+        }
+
+        .pyq-item {
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 12px;
+            padding: 20px;
+            margin-bottom: 15px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            transition: var(--transition);
+        }
+
+        .pyq-item:hover {
+            background: rgba(255, 255, 255, 0.1);
+            transform: translateX(10px);
+        }
+
+        .pyq-info h4 {
+            font-size: 1.1rem;
+            margin-bottom: 5px;
+            color: white;
+        }
+
+        .pyq-info span {
+            font-size: 0.9rem;
+            color: #a4b0be;
+            margin-right: 15px;
+        }
+
+        .filter-bar {
+            background: rgba(15, 32, 39, 0.8);
+            padding: 20px;
+            border-radius: 12px;
+            margin-bottom: 30px;
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        select {
+            padding: 10px 20px;
+            border-radius: 8px;
+            background: #1e272e;
+            color: white;
+            border: 1px solid #485460;
+            outline: none;
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="container nav-container">
+            <div class="logo">GATE <span>Master</span></div>
+            <div class="menu-toggle"><i class="fas fa-bars"></i></div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="subjects.html">Subjects</a></li>
+                <li><a href="pyq.html" class="active">PYQ</a></li>
+                <li><a href="mocktest.html">Mock Test</a></li>
+                <li><a href="study.html">Study Material</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="section header-mini" style="padding-top: 120px; padding-bottom: 40px;">
+        <div class="container animate fade-up">
+            <h1 style="color: white;">Previous Year Papers (PYQ)</h1>
+            <p style="color: #a4b0be;">Practice with real exam questions from the last 10 years.</p>
+        </div>
+    </header>
+
+    <section class="section" style="padding-top: 0;">
+        <div class="container">
+
+            <div class="filter-bar animate fade-up delay-1">
+                <select>
+                    <option>Select Branch</option>
+                    <option>Computer Science</option>
+                    <option>Mechanical</option>
+                    <option>Electrical</option>
+                </select>
+                <select>
+                    <option>Select Year</option>
+                    <option>2025</option>
+                    <option>2024</option>
+                    <option>2023</option>
+                    <option>2022</option>
+                </select>
+                <button class="btn btn-primary" style="padding: 10px 25px;">Filter</button>
+            </div>
+
+            <div class="pyq-list stagger-container">
+                <!-- Item 1 -->
+                <div class="pyq-item animate">
+                    <div class="pyq-info">
+                        <h4>GATE 2025 - Computer Science (Set 1)</h4>
+                        <span><i class="far fa-calendar-alt"></i> Feb 2025</span>
+                        <span><i class="far fa-file-pdf"></i> PDF</span>
+                    </div>
+                    <a href="#" class="btn btn-outline" style="padding: 8px 20px;"><i class="fas fa-download"></i>
+                        Download</a>
+                </div>
+
+                <!-- Item 2 -->
+                <div class="pyq-item animate">
+                    <div class="pyq-info">
+                        <h4>GATE 2024 - Computer Science (Set 1)</h4>
+                        <span><i class="far fa-calendar-alt"></i> Feb 2024</span>
+                        <span><i class="far fa-file-pdf"></i> PDF</span>
+                    </div>
+                    <a href="#" class="btn btn-outline" style="padding: 8px 20px;"><i class="fas fa-download"></i>
+                        Download</a>
+                </div>
+
+                <!-- Item 3 -->
+                <div class="pyq-item animate">
+                    <div class="pyq-info">
+                        <h4>GATE 2023 - Computer Science</h4>
+                        <span><i class="far fa-calendar-alt"></i> Feb 2023</span>
+                        <span><i class="far fa-file-pdf"></i> PDF</span>
+                    </div>
+                    <a href="#" class="btn btn-outline" style="padding: 8px 20px;"><i class="fas fa-download"></i>
+                        Download</a>
+                </div>
+
+                <!-- Item 4 -->
+                <div class="pyq-item animate">
+                    <div class="pyq-info">
+                        <h4>GATE 2022 - Computer Science</h4>
+                        <span><i class="far fa-calendar-alt"></i> Feb 2022</span>
+                        <span><i class="far fa-file-pdf"></i> PDF</span>
+                    </div>
+                    <a href="#" class="btn btn-outline" style="padding: 8px 20px;"><i class="fas fa-download"></i>
+                        Download</a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

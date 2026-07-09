@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mock Test - GATE Master</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .test-instructions {
+            background: rgba(255, 255, 255, 0.05);
+            padding: 40px;
+            border-radius: 20px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .instruction-list {
+            margin: 20px 0;
+            padding-left: 20px;
+            color: #a4b0be;
+        }
+
+        .instruction-list li {
+            margin-bottom: 15px;
+            list-style-type: disc;
+        }
+
+        .test-interface {
+            /* Hidden initially */
+            display: none;
+            background: rgba(15, 32, 39, 0.9);
+            padding: 30px;
+            border-radius: 15px;
+            border: 1px solid var(--secondary);
+        }
+
+        .timer {
+            font-size: 1.5rem;
+            color: var(--secondary);
+            font-weight: 700;
+            text-align: right;
+            margin-bottom: 20px;
+        }
+
+        .question-box {
+            margin-bottom: 30px;
+        }
+
+        .options label {
+            display: block;
+            margin-bottom: 15px;
+            padding: 15px;
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 8px;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+
+        .options label:hover {
+            background: rgba(27, 156, 252, 0.2);
+        }
+
+        .options input {
+            margin-right: 15px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="container nav-container">
+            <div class="logo">GATE <span>Master</span></div>
+            <div class="menu-toggle"><i class="fas fa-bars"></i></div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="subjects.html">Subjects</a></li>
+                <li><a href="pyq.html">PYQ</a></li>
+                <li><a href="mocktest.html" class="active">Mock Test</a></li>
+                <li><a href="study.html">Study Material</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="section header-mini" style="padding-top: 120px; padding-bottom: 40px;">
+        <div class="container animate fade-up">
+            <h1 style="color: white;">All India Mock Test Series</h1>
+            <p style="color: #a4b0be;">Evaluate your preparation with our standard mock tests.</p>
+        </div>
+    </header>
+
+    <section class="section">
+        <div class="container">
+
+            <div id="instructionsPanel" class="test-instructions animate fade-up delay-1">
+                <h2 style="margin-bottom: 20px; color: var(--secondary);">Instructions</h2>
+                <ul class="instruction-list">
+                    <li>Total Duration: 180 Minutes.</li>
+                    <li>Total Questions: 65.</li>
+                    <li>The clock will be set at the server. The countdown timer in the top right corner of screen will
+                        display the remaining time available for you to complete the examination.</li>
+                    <li>The Question Palette displayed on the right side of screen will show the status of each question
+                        using a color code.</li>
+                    <li>You can toggle between sections (General Aptitude / Core Subject).</li>
+                </ul>
+                <div class="text-center" style="margin-top: 40px;">
+                    <button id="startTestBtn" class="btn btn-primary">Start Test Now</button>
+                </div>
+            </div>
+
+            <div id="testPanel" class="test-interface animate">
+                <div class="flex justify-between items-center">
+                    <h3 style="color: white;">Section: General Aptitude</h3>
+                    <div class="timer"><i class="far fa-clock"></i> 02:59:59</div>
+                </div>
+
+                <div class="question-box">
+                    <p style="font-size: 1.2rem; margin-bottom: 20px;"><strong>Q.1)</strong> Choose the most appropriate
+                        word from the options given below to complete the following sentence:
+                        <br><br>
+                        If we manage to ____________ our natural resources, we would leave a better planet for our
+                        children.
+                    </p>
+
+                    <div class="options">
+                        <label><input type="radio" name="q1"> A. uphold</label>
+                        <label><input type="radio" name="q1"> B. restrain</label>
+                        <label><input type="radio" name="q1"> C. conserve</label>
+                        <label><input type="radio" name="q1"> D. cherish</label>
+                    </div>
+                </div>
+
+                <div class="flex justify-between">
+                    <button class="btn btn-outline">Previous</button>
+                    <button class="btn btn-primary">Save & Next</button>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+    <script>
+        // Simple script to toggle test interface
+        document.getElementById('startTestBtn').addEventListener('click', () => {
+            document.getElementById('instructionsPanel').style.display = 'none';
+            document.getElementById('testPanel').style.display = 'block';
+            document.getElementById('testPanel').classList.add('fade-up');
+        });
+    </script>
+</body>
+
+</html>
